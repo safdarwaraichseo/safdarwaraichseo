@@ -17,7 +17,8 @@ I help websites find and fix technical SEO issues faster, using custom crawl and
 Sargodha, Pakistan (PKT). Open to remote freelance work.
 
 ## Work
-- Project 1: coming soon
+- Project 1: A small Python script that checks titles, meta descriptions, H1 tags, canonicals and robots tags for a list of URLs and exports the results to CSV : https://github.com/safdarwaraichseo/seo-meta-checker
+
 - Project 2: coming soon
 
 ## Contact
