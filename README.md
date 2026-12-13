@@ -9,9 +9,10 @@ I help websites find and fix technical SEO issues faster, using custom crawl and
 - Monthly SEO monitoring and reporting
 
 ## Tools I build
-- Site crawler and audit reports
-- Meta title and description checker
-- Rank tracking reports (coming soon)
+
+- [Site crawler and audit reports](https://github.com/safdarwaraichseo/seo-meta-checker)
+- [Meta title and description checker](https://github.com/safdarwaraichseo/seo-meta-checker)
+- Rank tracking reports (In progress)
 
 ## Location
 Sargodha, Pakistan (PKT). Open to remote freelance work.
@@ -23,4 +24,4 @@ Sargodha, Pakistan (PKT). Open to remote freelance work.
 
 ## Contact
 - Email: safdarwaraich63@gmail.com
-- Website: https://www.seolyzerpro.com/
+- Website: [SEOLyzerPro](https://www.seolyzerpro.com)
