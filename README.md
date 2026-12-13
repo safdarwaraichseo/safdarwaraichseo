@@ -12,7 +12,7 @@ I help websites find and fix technical SEO issues faster, using custom crawl and
 
 - [Site crawler and audit reports](https://github.com/safdarwaraichseo/seo-meta-checker)
 - [Meta title and description checker](https://github.com/safdarwaraichseo/seo-meta-checker)
-- Rank tracking reports (In progress)
+- [Sitemap Validator](https://github.com/safdarwaraichseo/seo-meta-checker)
 
 ## Location
 Sargodha, Pakistan (PKT). Open to remote freelance work.
