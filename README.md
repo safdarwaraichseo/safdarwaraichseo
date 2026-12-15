@@ -1,29 +1,34 @@
 # Hi, I'm Safdar Waraich 👋
-**Technical SEO specialist | SEO automation with Python**
 
-I help websites find and fix technical SEO issues faster, using custom crawl and audit scripts.
+SEO freelancer from Sargodha, Punjab, Pakistan. I am learning Python and GitHub to automate technical SEO tasks.
 
-## Services
-- Technical SEO audits with prioritized fix lists
-- Fixes for redirects, canonicals, sitemaps and robots.txt
-- Monthly SEO monitoring and reporting
+## What I Build
 
-## Tools I build
+Small Python tools for technical SEO audits, all in one repository:
+[seo-meta-checker](https://github.com/safdarwaraichseo/seo-meta-checker)
 
-- [Site crawler and audit reports](https://github.com/safdarwaraichseo/seo-meta-checker)
-- [Meta title and description checker](https://github.com/safdarwaraichseo/seo-meta-checker)
-- [Sitemap Validator](https://github.com/safdarwaraichseo/seo-meta-checker)
+- **SEO Meta Checker** (`meta_checker.py`): checks titles, meta descriptions and H1 tags for a list of URLs.
+- **Site Crawler** (`crawler.py`): follows internal links, respects robots.txt and reports on-page issues.
+- **Crawl Summary** (`summary.py`): turns the crawler report into a short summary of issues.
+- **Broken Links Report** (`broken_links.py`): finds broken URLs across a site.
+- **Sitemap Validator** (`sitemap_validator.py`): checks sitemap URLs for status codes, redirects, noindex and canonical issues.
+- **GSC Fetch** (`gsc_fetch.py`): pulls query and page data from the Google Search Console API.
+- **Rank Tracker** (`gsc_tracker.py`): saves Search Console snapshots and compares query position changes between dates.
+- **Weekly Runner** (`run_weekly.bat`): runs the snapshots and comparisons in one click on Windows.
 
-## Location
-Sargodha, Pakistan (PKT). Open to remote freelance work.
+## Tech
 
-## Work
+Python · Requests · BeautifulSoup · Google Search Console API · Git and GitHub
 
-- **[SEO Meta Checker](https://github.com/safdarwaraichseo/seo-meta-checker)**: a small Python script that checks titles, meta descriptions, H1 tags, canonicals and robots tags for a list of URLs and exports the results to CSV.
-- **[Site Crawler](https://github.com/safdarwaraichseo/seo-meta-checker)**: crawls the internal pages of a website, flags SEO issues such as missing H1, long titles, duplicate descriptions and 404s, and exports an audit report to CSV.
-- **[Broken Links Report](https://github.com/safdarwaraichseo/seo-meta-checker)**: reads a crawl report and lists every broken URL along with the page where the link was found.
-- **[Sitemap Validator](https://github.com/safdarwaraichseo/seo-meta-checker)**: reads an XML sitemap, including sitemap index files, and checks every URL for redirects, error status codes, noindex tags and canonical problems.
+## My Websites
+
+- [SEOlyzerPro](https://www.seolyzerpro.com)
+- [SEOBoxPro](https://www.seoboxpro.com)
+
+## Currently Working On
+
+- Weekly rank tracking reports from Search Console data
+- Clearer documentation for each tool
 
 ## Contact
 - Email: safdarwaraich63@gmail.com
-- Website: [SEOLyzerPro](https://www.seolyzerpro.com)
